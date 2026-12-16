@@ -8,3 +8,5 @@ themes/
 init_docsy.sh
 package-lock.json
 .hugo_build.lock
+__pycache__/
+*.pyc
